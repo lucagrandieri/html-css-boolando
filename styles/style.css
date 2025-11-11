@@ -1,0 +1,176 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 10px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    font-size: 1.5rem;
+}
+
+.orange-background {
+    background-color: #ff6900;
+}
+
+.black-background {
+    background-color: black;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-container { 
+    display: flex;
+    width: 80%;
+    margin: 0 auto;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+}
+
+.target {
+    display: flex;
+    gap: 2rem;
+}
+
+.logo-boolean {
+    width: 20rem;
+}
+
+.links {
+    display: flex;
+    gap: 2rem;
+}
+
+.cards-container {
+  width: 80%;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: flex-start;
+  padding: 5rem 0;
+}
+
+.img-container {
+  position: relative;
+  width: 100%;
+  height: auto; 
+}
+
+.default-img {
+  width: 100%;
+}
+
+.hover-img {
+    display: none;
+}
+
+
+.img-container img {
+  width: 100%;
+}
+
+.card {
+    flex-basis: calc((100% / 3) - (40px / 3));
+    min-width: 0;
+    position: relative;
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+}
+
+.marchio {
+    font-size: 1.5rem;
+}
+
+.modello {
+    font-size: 2rem;
+}
+
+.text-red {
+    color: red;
+    font-size: 1.5rem;
+}
+
+.text-linethrough {
+    color: black;
+    text-decoration: line-through;
+}
+
+.fa-regular {
+    background-color: white;
+    font-size: 5rem;
+    margin-top: 2rem;
+    position: absolute;
+    top: 1rem;
+    right: 0;
+}
+
+.label {
+    font-size: 2rem;
+    background-color: red;
+    color: white;
+    font-weight: bold;
+    position: absolute;
+    bottom: 10rem;
+    left: 0;
+    padding: 0.5rem;
+}
+
+.label2 {
+  font-size: 2rem;
+    background-color: green;
+    color: white;
+    font-weight: bold;
+    position: absolute;
+    bottom: 10rem;
+    left: 6rem;
+    padding: 0.5rem;  
+}
+
+.green-background {
+    background-color: green;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    margin: 0 auto;
+    padding: 1rem 0;
+}
+
+.text-white {
+    color: white;
+    font-size: 2rem;
+}
+
+.text2-white {
+    color: white;
+    font-size: 1.5rem;
+}
+
+.img-container:hover .default-img {
+    display: none;
+}
+
+.img-container:hover .hover-img {
+    display: block;
+}
+
+.fa-regular:hover {
+    color: red;
+}
