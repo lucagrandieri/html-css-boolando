@@ -73,6 +73,7 @@ header {
 
 .hover-img {
     display: none;
+    width: 100%;
 }
 
 
@@ -83,7 +84,6 @@ header {
 .card {
     flex-basis: calc((100% / 3) - (40px / 3));
     min-width: 0;
-    position: relative;
 }
 
 .card img {
